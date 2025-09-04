@@ -16,23 +16,23 @@ from  https://github.com/gitxpy/libreoffice-alt-search/tree/main/Code/Help
 
 ### Batch keywords
 
-	* [Name]
-	* [Find]
-	* [Replace]
-	* [Parameters]
-	* [Command]
-	* [End]
-	* MatchCase
-	* WholeWord
-	* ParaStyles
-	* Regular
-	* CurrSelection
-	* Backwards
-	* MsgOff
-	* Find
-	* FindAll
-	* Replace
-	* ReplaceAll
-	* Count
-	* NoSummary
-	* PreserveCapital
+* [Name]
+* [Find]
+* [Replace]
+* [Parameters]
+* [Command]
+* [End]
+* MatchCase
+* WholeWord
+* ParaStyles
+* Regular
+* CurrSelection
+* Backwards
+* MsgOff
+* Find
+* FindAll
+* Replace
+* ReplaceAll
+* Count
+* NoSummary
+* PreserveCapital
