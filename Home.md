@@ -11,3 +11,26 @@ Localized Help Pages : https://github.com/gitxpy/libreoffice-alt-search/tree/mai
 * [IT](https://htmlpreview.github.io/?https://github.com/gitxpy/libreoffice-alt-search/blob/main/Code/Help/HelpAltSearch_it.html)
 * [NL](https://htmlpreview.github.io/?https://github.com/gitxpy/libreoffice-alt-search/blob/main/Code/Help/HelpAltSearch_nl.html)
 * [RU](https://htmlpreview.github.io/?https://github.com/gitxpy/libreoffice-alt-search/blob/main/Code/Help/HelpAltSearch_ru.html)
+
+### Batch keywords
+
+	* [Name]
+	* [Find]
+	* [Replace]
+	* [Parameters]
+	* [Command]
+	* [End]
+	* MatchCase
+	* WholeWord
+	* ParaStyles
+	* Regular
+	* CurrSelection
+	* Backwards
+	* MsgOff
+	* Find
+	* FindAll
+	* Replace
+	* ReplaceAll
+	* Count
+	* NoSummary
+	* PreserveCapital
