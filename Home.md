@@ -14,6 +14,13 @@ from  https://github.com/gitxpy/libreoffice-alt-search/tree/main/Code/Help
 * [NL](https://rawcdn.githack.com/gitxpy/libreoffice-alt-search/master/Code/Help/HelpAltSearch_nl.html)
 * [RU](https://rawcdn.githack.com/gitxpy/libreoffice-alt-search/master/Code/Help/HelpAltSearch_ru.html)
 
+UI language can be changed by right clicking on the help button <img width="40" alt="help button" src="https://github.com/user-attachments/assets/a6985536-ad7a-47ee-b703-d4cc0c858d78" />
+and selecting in the list dialog : 
+
+<img width="137" alt="select dialog" src="https://github.com/user-attachments/assets/ee868407-5414-4b51-b9cd-3f6c1cecd7a2" />
+
+
+
 ### Batch keywords
 
 * [Name]
